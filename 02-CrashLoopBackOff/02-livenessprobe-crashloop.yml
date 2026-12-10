@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: crashlooplearning
-        image: kiran0099/crashtest2
+        image: kiran0099/crashtest2:v2
         ports:
         - containerPort: 8000
         livenessProbe:
